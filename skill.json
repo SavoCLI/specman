@@ -1,0 +1,22 @@
+{
+  "name": "specman",
+  "version": "1.0.0",
+  "description": "Specman-driven development: an LLM reads and amends a project's specification through Specman's MCP tools (or CLI/HTTP), implements against it, tags .NET tests to acceptance criteria with [SpecificationTest], runs verification, and reports only what evidence proves — passed, failed, blocked, not covered, or regressed, tied to spec revisions.",
+  "tags": [
+    "specman",
+    "specification",
+    "spec-driven",
+    "requirements",
+    "acceptance-criteria",
+    "verification",
+    "regression",
+    "mcp",
+    "opencode",
+    "ai-agents",
+    "project-rules",
+    "dotnet",
+    "testing",
+    "traceability"
+  ],
+  "entrypoint": "SKILL.md"
+}
