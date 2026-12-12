@@ -68,3 +68,4 @@ something once", not "the build is green".
 | regressions, failed vs blocked runs, run history, spec revisions | `verification/regressions-and-blocked.md` |
 | the full loop: "use specman, build X" end to end | `workflow/the-verification-loop.md` |
 | no MCP client: harness CLI (`next` / `verify` / `amend`), asking the user what to tackle first | `workflow/harness-cli.md` |
+| a paste-ready kickoff prompt to give the user's harness | `workflow/paste-prompt.md` |
