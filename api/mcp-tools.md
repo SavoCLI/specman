@@ -48,6 +48,8 @@ Unknown methods return JSON-RPC error `-32601`.
 | `get_report` | — | counts by state, coverage, regressions, per-requirement states, runs |
 | `list_uncovered` | `states?[]` (default `notCovered`, `notRun`) | requirements/criteria lacking passing evidence |
 | `get_requirement_status` | `requirementId`, `specId?` | one requirement: criteria states, tests, latest outcomes |
+| `next_task` | — | the single most useful next task (failed → blocked → not covered → not run → manual → empty rules), plus ordered options — ask the user to pick when options are alternatives |
+| `verify_target` | `targetId`, `run?` (default true) | completion gate: `passed` only if the target is Passed in the latest run AND no regressions vs previous run |
 | `run_tests` | — | discovers test projects, runs `dotnet test`, records run, returns results + regressions |
 | `get_run` / `list_runs` | `runId` / — | one recorded run (failures, blocked projects, spec revisions) / summaries |
 | `generate_test_stubs` | `specId`, `requirementId` | deterministic xUnit stubs per criterion (no AI needed) |
